@@ -1,6 +1,9 @@
-<a href="https://auvryon.wuaze.com/"><picture>
+<p align="center">
   <source media="(prefers-color-scheme: dark)" srcset="assets/horizon.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/horizon.svg">
+</p>
+
+<a href="https://auvryon.wuaze.com/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
   <img src="assets/terminal-dark.svg" alt="auvryon@dev: whoami. auvryon. developer. " width="100%">
