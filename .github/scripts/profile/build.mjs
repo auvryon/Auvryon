@@ -47,18 +47,22 @@ const avatarRaw = readFileSync(new URL('./avatar.txt', import.meta.url), 'utf8')
 
 function avatarRows(invert) {
   const g = avatarRaw.map(l => [...l]);
-  // The flat grey backdrop renders as '%'; flood it from the edges so only the figure is left.
+  // El fondo es el carácter más frecuente en los bordes de la imagen.
+  const count = {};
+  g.forEach((row, y) => row.forEach((ch, x) => {
+    if (y === 0 || x === 0 || y === g.length - 1 || x === row.length - 1) count[ch] = (count[ch] || 0) + 1;
+  }));
+  const BG = Object.entries(count).sort((a, b) => b[1] - a[1])[0][0];
   const stack = [];
   g.forEach((row, y) => row.forEach((ch, x) => {
-    if ((y === 0 || x === 0 || y === g.length - 1 || x === row.length - 1) && ch === '%') stack.push([x, y]);
+    if ((y === 0 || x === 0 || y === g.length - 1 || x === row.length - 1) && ch === BG) stack.push([x, y]);
   }));
   while (stack.length) {
     const [x, y] = stack.pop();
-    if (g[y]?.[x] !== '%') continue;
+    if (g[y]?.[x] !== BG) continue;
     g[y][x] = null;
     stack.push([x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]);
   }
-  // Light theme: dark ink on a light page, so the ramp flips.
   return g.map(row => row.map(ch => (ch === null ? ' ' : invert ? RAMP[RAMP.length - 1 - RAMP.indexOf(ch)] ?? ch : ch)).join(''));
 }
 
