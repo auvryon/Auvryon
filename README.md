@@ -3,7 +3,6 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
   <img src="assets/terminal-dark.svg" alt="auvryon@dev: whoami. auvryon. developer. " width="100%">
 </picture></a>
-
 <p align="center">
   <a href="https://buymeacoffee.com/auvryon"><img src="assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;
 
