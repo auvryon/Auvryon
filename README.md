@@ -10,4 +10,4 @@
   <a href="https://buymeacoffee.com/auvryon"><img src="assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>
 </p>
 
-<p align="center"><sub><a href="https://auvryon.wuaze.com/">auvryon.wuaze.com</a> · <a href="https://x.com/auvryon">x.com/auvryon</a></sub></p>
+<p align="center"><sub><a href="https://auvryon.wuaze.com/">auvryon.wuaze.com</a> · <a href="https://x.com/auvryon">x.com/auvryon</a> · <a href="https://auvryon.gamer.free/">auvryon.wuaze.com</a></sub></p>
