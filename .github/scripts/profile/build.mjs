@@ -93,7 +93,7 @@ const out = (segs, bar) => ({ cmd: false, segs, bar });
 
 const lines = [
   cmd('whoami'),
-  out([[`${cfg.user}. developer. i make cool stuff.`, 'fg']]),
+  out([[`${cfg.user}. developer. asado first, deploy later.`, 'fg']]),
   cmd('ls ~/relics --sort=stars'),
   ...top.map((r, i) => out(
     [[cut(r.name, 22).padEnd(24), i === 0 ? 'gold' : 'fg'], [' '.repeat(18), 'dim'], [`★ ${r.stargazers_count}`, 'gold']],
