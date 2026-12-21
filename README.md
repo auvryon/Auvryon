@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://auvryon.wuaze.com/"><img src="assets/buttons/web.svg" alt="auvryon.wuaze.com" height="60"></a>
-  <a href="https://x.com/auvryon"><img src="assets/buttons/x.svg" alt="x.com/auvryon" height="60"></a>
-  <a href="https://auvryon.gamer.free/"><img src="assets/buttons/gamer.svg" alt="auvryon.gamer.free" height="60"></a>
+  <a href="https://auvryon.wuaze.com/"><img src="assets/web.svg" alt="auvryon.wuaze.com" height="60"></a>
+  <a href="https://x.com/auvryon"><img src="assets/x.svg" alt="x.com/auvryon" height="60"></a>
+  <a href="https://auvryon.gamer.free/"><img src="assets/gamer.svg" alt="auvryon.gamer.free" height="60"></a>
 </p>
